@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenCode Go usage meter",
+    "description": "Shows OpenCode Go's 5-hour, weekly and monthly usage meters in a slim bar above the composer, aligned with the message input. Refreshes every five minutes or on click. Reads the account's own usage endpoint with the OPENCODE_GO_API_KEY already stored in this profile; the key never leaves the Host and nothing is sent anywhere else. Turning the bundle off removes the bar."
+  }
+}

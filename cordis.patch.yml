@@ -1,0 +1,5 @@
+# dsh bundle patch: one Host row. The browser half rides on this package's
+# `dsh.client` manifest entry (`./client`), served by the module graph.
+- insert:
+    - id: ocg-usage
+      name: 'dsh-ocg-usage'
